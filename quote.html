@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>اطلب عرض سعر | واسم ساين للدعاية والإعلان والديكور</title>
+  <meta name="description" content="اطلب عرض سعر للوحتك أو واجهتك من واسم ساين في خطوات قصيرة: اختر الخدمة ونوع اللوحة والمقاس والمدينة، وتصلنا رسالتك مرتبة على واتساب.">
+  <meta name="theme-color" content="#071A33">
+  <link rel="icon" type="image/png" href="assets/images/brand/w-mark-sm.png">
+  <link rel="preload" href="assets/fonts/tajawal-800-ar.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tajawal-400-ar.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/quote.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <!-- ============ الهيدر (مطابق في كل الصفحات) ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="واسم ساين — الصفحة الرئيسية">
+        <img class="brand__mark" src="assets/images/brand/w-mark-sm.png" width="200" height="83" alt="">
+        <span class="brand__text">
+          <span class="brand__name">واسم ساين</span>
+          <span class="brand__latin">WASM SIGN</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <span class="nav-toggle__bars"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">الرئيسية</a></li>
+          <li><a class="site-nav__link" href="services.html">خدماتنا</a></li>
+          <li><a class="site-nav__link" href="portfolio.html">أعمالنا</a></li>
+          <li><a class="site-nav__link" href="process.html">كيف نعمل</a></li>
+          <li><a class="site-nav__link" href="about.html">من نحن</a></li>
+          <li><a class="site-nav__link" href="tool.html">صمّم لوحتك</a></li>
+        </ul>
+        <div class="site-nav__cta"><a class="btn btn--primary btn--sm" href="quote.html" aria-current="page">اطلب عرض سعر</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ رأس الصفحة ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow">طلب عرض سعر</p>
+        <h1 class="page-hero__title" id="page-title">أخبرنا عن لوحتك في خطوات قصيرة</h1>
+        <p class="page-hero__lead">أجب عن بعض الأسئلة البسيطة، وفي النهاية تُفتح لك رسالة مرتبة على واتساب، وأنت من يضغط إرسال.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="نموذج طلب عرض السعر">
+      <div class="container quote-layout">
+
+        <!-- بديل يظهر إذا لم يعمل JavaScript -->
+        <div class="quote-fallback card">
+          <h2>تواصل معنا مباشرة</h2>
+          <p>يحتاج النموذج إلى تفعيل JavaScript في المتصفح. يمكنك بدلاً من ذلك مراسلتنا على واتساب أو الاتصال بنا، وإخبارنا بنوع الخدمة والمقاس التقريبي ومدينتك.</p>
+          <div class="hero__actions">
+            <a class="btn btn--wa" href="https://wa.me/966551875110?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1." target="_blank" rel="noopener">راسلنا على واتساب</a>
+            <a class="btn btn--ghost" href="tel:+966551875110">اتصل: <span dir="ltr">055 187 5110</span></a>
+          </div>
+        </div>
+
+        <!-- ============ النموذج ============ -->
+        <form class="quote-form card" id="quote-form" novalidate>
+          <div class="q-progress">
+            <div class="q-progress__meta">
+              <span class="q-progress__label" id="q-progress-label">الخطوة 1</span>
+              <span class="q-progress__name" id="q-progress-name"></span>
+            </div>
+            <div class="q-progress__track" role="progressbar" aria-labelledby="q-progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="q-progress__bar" id="q-progress-bar"></span>
+            </div>
+          </div>
+
+          <!-- 1) نوع الخدمة -->
+          <fieldset class="q-step" data-step="service" data-name="الخدمة">
+            <legend class="q-step__title" tabindex="-1">ما الخدمة التي تحتاجها؟</legend>
+            <div class="q-options q-options--grid">
+              <label class="q-option"><input type="radio" name="service" value="لوحات مضيئة" data-sign data-size>
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="10" rx="2"/><path d="M8 19h8M12 15v4"/></svg></span>لوحات مضيئة</span></label>
+              <label class="q-option"><input type="radio" name="service" value="حروف بارزة" data-sign data-size>
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 9 5l5 14M6 14h6"/><path d="M15 9h3a2.5 2.5 0 0 1 0 5h-3V9zM15 14h3.5a2.5 2.5 0 0 1 0 5H15v-5"/></svg></span>حروف بارزة</span></label>
+              <label class="q-option"><input type="radio" name="service" value="واجهات وكلادينج" data-sign data-size>
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6M5 11h14"/></svg></span>واجهات وكلادينج</span></label>
+              <label class="q-option"><input type="radio" name="service" value="هوية بصرية">
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></span>هوية بصرية</span></label>
+              <label class="q-option"><input type="radio" name="service" value="طباعة إعلانية" data-size>
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/></svg></span>طباعة إعلانية</span></label>
+              <label class="q-option"><input type="radio" name="service" value="بروفايلات ومطبوعات">
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg></span>بروفايلات ومطبوعات</span></label>
+              <label class="q-option"><input type="radio" name="service" value="موقع إلكتروني">
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></span>موقع إلكتروني</span></label>
+              <label class="q-option"><input type="radio" name="service" value="أكثر من خدمة" data-sign data-size>
+                <span class="q-option__box"><span class="q-option__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>أكثر من خدمة</span></label>
+            </div>
+            <p class="q-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 2) نوع اللوحة -->
+          <fieldset class="q-step" data-step="sign" data-name="نوع اللوحة">
+            <legend class="q-step__title" tabindex="-1">ما نوع اللوحة التي تفكر بها؟</legend>
+            <p class="q-step__hint">اختر الأقرب لفكرتك، ويمكننا اقتراح الأنسب بعد معرفة واجهتك.</p>
+            <div class="q-options">
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="لوحة مضيئة (صندوق مضيء)"><span class="q-option__box">لوحة مضيئة (صندوق مضيء)</span></label>
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="حروف بارزة مضيئة"><span class="q-option__box">حروف بارزة مضيئة</span></label>
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="حروف بارزة بدون إضاءة"><span class="q-option__box">حروف بارزة بدون إضاءة</span></label>
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="لوحة نيون"><span class="q-option__box">لوحة نيون</span></label>
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="لوحة مسطحة بدون إضاءة"><span class="q-option__box">لوحة مسطحة بدون إضاءة</span></label>
+              <label class="q-option q-option--row"><input type="radio" name="sign" value="لا أعرف، أحتاج اقتراحكم"><span class="q-option__box">لا أعرف، أحتاج اقتراحكم</span></label>
+            </div>
+            <p class="q-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 3) المقاس التقريبي -->
+          <fieldset class="q-step" data-step="size" data-name="المقاس">
+            <legend class="q-step__title" tabindex="-1">ما المقاس التقريبي؟</legend>
+            <p class="q-step__hint">بالمتر، ويكفي التقدير. إن لم تكن متأكداً اختر "لا أعرف المقاس".</p>
+            <div class="q-size">
+              <div class="q-field">
+                <label for="q-width">العرض (متر)</label>
+                <input id="q-width" name="width" type="text" inputmode="decimal" autocomplete="off" placeholder="مثال: 4">
+              </div>
+              <span class="q-size__x" aria-hidden="true">×</span>
+              <div class="q-field">
+                <label for="q-height">الارتفاع (متر)</label>
+                <input id="q-height" name="height" type="text" inputmode="decimal" autocomplete="off" placeholder="مثال: 1.2">
+              </div>
+            </div>
+            <label class="q-check"><input type="checkbox" name="sizeUnknown" id="q-size-unknown"><span>لا أعرف المقاس</span></label>
+            <p class="q-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 4) المدينة -->
+          <fieldset class="q-step" data-step="city" data-name="المدينة">
+            <legend class="q-step__title" tabindex="-1">في أي مدينة موقعك؟</legend>
+            <div class="q-options q-options--grid q-options--3">
+              <label class="q-option"><input type="radio" name="city" value="الرياض"><span class="q-option__box q-option__box--center">الرياض</span></label>
+              <label class="q-option"><input type="radio" name="city" value="الدمام"><span class="q-option__box q-option__box--center">الدمام</span></label>
+              <label class="q-option"><input type="radio" name="city" value="جدة"><span class="q-option__box q-option__box--center">جدة</span></label>
+              <label class="q-option"><input type="radio" name="city" value="other"><span class="q-option__box q-option__box--center">مدينة أخرى</span></label>
+            </div>
+            <div class="q-field q-field--other" id="q-city-other-wrap" hidden>
+              <label for="q-city-other">اكتب اسم المدينة</label>
+              <input id="q-city-other" name="cityOther" type="text" autocomplete="address-level2">
+            </div>
+            <p class="q-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 5) الاسم والجوال -->
+          <fieldset class="q-step" data-step="contact" data-name="بياناتك">
+            <legend class="q-step__title" tabindex="-1">كيف نناديك؟</legend>
+            <div class="q-field">
+              <label for="q-name">الاسم</label>
+              <input id="q-name" name="name" type="text" autocomplete="name" maxlength="60">
+            </div>
+            <div class="q-field">
+              <label for="q-phone">رقم الجوال</label>
+              <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="05XXXXXXXX" maxlength="16">
+            </div>
+            <p class="q-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 6) ملاحظات -->
+          <fieldset class="q-step" data-step="notes" data-name="ملاحظات">
+            <legend class="q-step__title" tabindex="-1">هل تريد إضافة ملاحظات؟ <span class="q-optional">(اختياري)</span></legend>
+            <div class="q-field">
+              <label for="q-notes">ملاحظاتك</label>
+              <textarea id="q-notes" name="notes" rows="4" maxlength="500" placeholder="مثل: اسم المحل، الألوان المفضلة، أو أي تفاصيل عن الواجهة"></textarea>
+            </div>
+          </fieldset>
+
+          <!-- 7) المراجعة والإرسال -->
+          <fieldset class="q-step" data-step="review" data-name="المراجعة">
+            <legend class="q-step__title" tabindex="-1">راجع طلبك</legend>
+            <dl class="q-summary" id="q-summary"></dl>
+            <div class="q-photo">
+              <span class="q-photo__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg></span>
+              <p><strong>أرفق صورة واجهتك في المحادثة.</strong> بعد إرسال الرسالة على واتساب، صوّر واجهة محلك وأرسلها في نفس المحادثة، فهذا يساعدنا على فهم المكان والمقاس.</p>
+            </div>
+            <a class="btn btn--wa q-send" id="q-send" href="https://wa.me/966551875110" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+              افتح واتساب برسالتك
+            </a>
+            <p class="q-send-note">سيفتح واتساب والرسالة جاهزة، ولن تُرسل حتى تضغط زر الإرسال هناك.</p>
+          </fieldset>
+
+          <div class="q-nav">
+            <button type="button" class="btn btn--ghost q-back" id="q-back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              رجوع
+            </button>
+            <button type="submit" class="btn btn--primary q-next" id="q-next">
+              التالي
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            </button>
+          </div>
+        </form>
+
+        <!-- ============ جانب: ماذا يحدث بعد ذلك ============ -->
+        <aside class="quote-aside" aria-labelledby="next-title">
+          <div class="card">
+            <h2 class="quote-aside__title" id="next-title">ماذا يحدث بعد رسالتك؟</h2>
+            <ol class="quote-aside__steps">
+              <li><span>1</span><p>تصلنا رسالتك على واتساب بكل التفاصيل التي اخترتها.</p></li>
+              <li><span>2</span><p>نراجع الطلب ونسألك عمّا ينقص، مثل صورة الواجهة أو الموقع.</p></li>
+              <li><span>3</span><p>نرسل لك عرض السعر والتصور المقترح.</p></li>
+            </ol>
+          </div>
+          <div class="card quote-aside__call">
+            <p>تفضّل الحديث مباشرة؟</p>
+            <a class="link-arrow" href="tel:+966551875110">
+              اتصل بنا: <span dir="ltr">055 187 5110</span>
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ الفوتر (مطابق في كل الصفحات) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="واسم ساين — الصفحة الرئيسية">
+          <img class="brand__mark" src="assets/images/brand/w-mark-sm.png" width="200" height="83" alt="" loading="lazy">
+          <span class="brand__text">
+            <span class="brand__name">واسم ساين</span>
+            <span class="brand__latin">WASM SIGN</span>
+          </span>
+        </a>
+        <p>للدعاية والإعلان والديكور: لوحات مضيئة، حروف بارزة، واجهات، هوية بصرية ومطبوعات.</p>
+      </div>
+      <nav aria-label="روابط الصفحات">
+        <h2 class="footer-title">الصفحات</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="process.html">كيف نعمل</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="tool.html">صمّم لوحتك</a></li>
+          <li><a href="quote.html">اطلب عرض سعر</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">مدننا</h2>
+        <ul class="footer-cities">
+          <li>الرياض</li>
+          <li>الدمام</li>
+          <li>جدة</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">تواصل معنا</h2>
+        <ul class="footer-contact">
+          <li>
+            <a href="tel:+966551875110">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              <span dir="ltr">055 187 5110</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/966551875110?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D8%B3%D9%85%20%D8%B3%D8%A7%D9%8A%D9%86." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+              واتساب
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> واسم ساين للدعاية والإعلان والديكور</span>
+      <span>المملكة العربية السعودية</span>
+    </div>
+  </footer>
+
+  <!-- ============ أزرار التواصل الثابتة ============ -->
+  <div class="contact-dock" role="complementary" aria-label="تواصل سريع">
+    <a class="contact-dock__btn contact-dock__btn--wa" href="https://wa.me/966551875110?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D8%B3%D9%85%20%D8%B3%D8%A7%D9%8A%D9%86." target="_blank" rel="noopener" aria-label="راسلنا على واتساب">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+      <span>واتساب</span>
+    </a>
+    <a class="contact-dock__btn contact-dock__btn--call" href="tel:+966551875110" aria-label="اتصل بنا 0551875110">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>اتصال</span>
+    </a>
+  </div>
+</body>
+</html>

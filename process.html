@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>كيف نعمل | مراحل تنفيذ لوحتك مع واسم ساين</title>
+  <meta name="description" content="تعرّف على مراحل العمل مع واسم ساين: نسمع فكرتك، نرسم التصور، نصنع التفاصيل، ونظهر علامتك على واجهتك في الرياض والدمام وجدة.">
+  <meta name="theme-color" content="#071A33">
+  <link rel="icon" type="image/png" href="assets/images/brand/w-mark-sm.png">
+  <link rel="preload" href="assets/fonts/tajawal-800-ar.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tajawal-400-ar.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/process.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <!-- ============ الهيدر (مطابق في كل الصفحات) ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="واسم ساين — الصفحة الرئيسية">
+        <img class="brand__mark" src="assets/images/brand/w-mark-sm.png" width="200" height="83" alt="">
+        <span class="brand__text">
+          <span class="brand__name">واسم ساين</span>
+          <span class="brand__latin">WASM SIGN</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة">
+        <span class="nav-toggle__bars"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">الرئيسية</a></li>
+          <li><a class="site-nav__link" href="services.html">خدماتنا</a></li>
+          <li><a class="site-nav__link" href="portfolio.html">أعمالنا</a></li>
+          <li><a class="site-nav__link" href="process.html" aria-current="page">كيف نعمل</a></li>
+          <li><a class="site-nav__link" href="about.html">من نحن</a></li>
+          <li><a class="site-nav__link" href="tool.html">صمّم لوحتك</a></li>
+        </ul>
+        <div class="site-nav__cta"><a class="btn btn--primary btn--sm" href="quote.html">اطلب عرض سعر</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ رأس الصفحة ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow">كيف نعمل</p>
+        <h1 class="page-hero__title" id="page-title">من فكرة في بالك إلى علامة على واجهتك</h1>
+        <p class="page-hero__lead">أربع مراحل واضحة، تعرف في كل واحدة منها ما الذي نعمل عليه، وما الذي نحتاجه منك، وما الذي تراه قبل الانتقال لما بعدها.</p>
+      </div>
+    </section>
+
+    <!-- ============ المراحل ============ -->
+    <section class="section section--tight" aria-label="مراحل العمل">
+      <div class="container">
+        <div class="timeline" id="timeline">
+        <div class="timeline__track" aria-hidden="true"><span class="timeline__fill" id="timeline-fill"></span></div>
+        <ol class="timeline__list">
+
+          <!-- 1 -->
+          <li class="stage" data-stage>
+            <span class="stage__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10h6M9 13.5h4"/></svg>
+            </span>
+            <div class="stage__card card" data-reveal>
+              <span class="stage__num" aria-hidden="true">01</span>
+              <h2 class="stage__title">نسمع فكرتك</h2>
+              <p class="stage__lead">تراسلنا على واتساب أو تتصل بنا، وتخبرنا عن نشاطك وواجهتك وما تريد أن يراه عميلك. نسألك الأسئلة التي تساعدنا على فهم المكان والفكرة.</p>
+              <details class="stage__more">
+                <summary>ما نحتاجه منك، وما تحصل عليه</summary>
+                <div class="stage__cols">
+                  <div>
+                    <h3>نحتاج منك</h3>
+                    <ul class="stage__list">
+                      <li>صورة واضحة لواجهتك أو المكان</li>
+                      <li>المقاس التقريبي إن كنت تعرفه</li>
+                      <li>اسم المحل أو الشعار إن وُجد</li>
+                      <li>المدينة والموقع</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>تحصل على</h3>
+                    <ul class="stage__list stage__list--get">
+                      <li>فهم مشترك لما تحتاجه</li>
+                      <li>اقتراح لنوع اللوحة الأنسب لواجهتك</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <!-- 2 -->
+          <li class="stage" data-stage>
+            <span class="stage__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+            </span>
+            <div class="stage__card card" data-reveal>
+              <span class="stage__num" aria-hidden="true">02</span>
+              <h2 class="stage__title">نرسم التصور</h2>
+              <p class="stage__lead">نجهّز تصوراً للوحة كما ستبدو على واجهتك، مع عرض السعر. تراجعه وتعدّل عليه حتى يصبح كما تريد، ولا نبدأ التصنيع قبل موافقتك.</p>
+              <details class="stage__more">
+                <summary>ما نحتاجه منك، وما تحصل عليه</summary>
+                <div class="stage__cols">
+                  <div>
+                    <h3>نحتاج منك</h3>
+                    <ul class="stage__list">
+                      <li>ملاحظاتك على التصور</li>
+                      <li>تفضيلاتك في الألوان ونوع الإضاءة</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>تحصل على</h3>
+                    <ul class="stage__list stage__list--get">
+                      <li>تصور مرئي للوحة على واجهتك</li>
+                      <li>عرض سعر واضح</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <!-- 3 -->
+          <li class="stage" data-stage>
+            <span class="stage__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+            </span>
+            <div class="stage__card card" data-reveal>
+              <span class="stage__num" aria-hidden="true">03</span>
+              <h2 class="stage__title">نصنع التفاصيل</h2>
+              <p class="stage__lead">بعد اعتماد التصور نبدأ التصنيع: الخامات، والإضاءة، والتشطيب. نهتم بالتفاصيل الصغيرة لأنها ما يصنع الفرق عند النظر إلى اللوحة من قريب.</p>
+              <details class="stage__more">
+                <summary>ما نحتاجه منك، وما تحصل عليه</summary>
+                <div class="stage__cols">
+                  <div>
+                    <h3>نحتاج منك</h3>
+                    <ul class="stage__list">
+                      <li>موافقتك النهائية على التصور</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>تحصل على</h3>
+                    <ul class="stage__list stage__list--get">
+                      <li>لوحة مصنوعة حسب التصور المعتمد</li>
+                      <li>تواصل معك عند الحاجة لأي توضيح</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <!-- 4 -->
+          <li class="stage" data-stage>
+            <span class="stage__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <div class="stage__card card" data-reveal>
+              <span class="stage__num" aria-hidden="true">04</span>
+              <h2 class="stage__title">نظهر علامتك</h2>
+              <p class="stage__lead">نركّب اللوحة في موقعها، ونتأكد من التثبيت والإضاءة، لتظهر علامتك على واجهتك كما اتفقنا.</p>
+              <details class="stage__more">
+                <summary>ما نحتاجه منك، وما تحصل عليه</summary>
+                <div class="stage__cols">
+                  <div>
+                    <h3>نحتاج منك</h3>
+                    <ul class="stage__list">
+                      <li>تنسيق موعد مناسب للتركيب</li>
+                      <li>إمكانية الوصول إلى مكان اللوحة</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>تحصل على</h3>
+                    <ul class="stage__list stage__list--get">
+                      <li>لوحة مركّبة ومضاءة على واجهتك</li>
+                      <li>علامة يراها عملاؤك من بعيد</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ جهّز قبل أن تراسلنا ============ -->
+    <section class="section section--alt" aria-labelledby="prep-title">
+      <div class="container prep">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">قبل أن تبدأ</p>
+          <h2 class="section-title" id="prep-title">جهّز هذه الأشياء لتكون البداية أسرع</h2>
+          <p class="section-lead">لا يلزم أن تكون كلها جاهزة، لكن كل ما تجهّزه يساعدنا على فهم طلبك من أول رسالة.</p>
+        </div>
+        <ul class="prep__grid">
+          <li class="card prep__item" data-reveal>
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg></span>
+            <h3>صورة الواجهة</h3>
+            <p>صورة من الأمام وأخرى من بعيد إن أمكن.</p>
+          </li>
+          <li class="card prep__item" data-reveal style="--reveal-delay:.06s">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></svg></span>
+            <h3>المقاس التقريبي</h3>
+            <p>عرض وارتفاع المكان المخصص للوحة، ولو بالتقدير.</p>
+          </li>
+          <li class="card prep__item" data-reveal style="--reveal-delay:.12s">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <h3>الشعار أو الاسم</h3>
+            <p>ملف الشعار إن وُجد، أو الاسم كما تريده أن يظهر.</p>
+          </li>
+          <li class="card prep__item" data-reveal style="--reveal-delay:.18s">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <h3>المدينة والموقع</h3>
+            <p>الرياض أو الدمام أو جدة، وموقع المحل.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ الدعوة النهائية ============ -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <h2 id="cta-title">ابدأ المرحلة الأولى الآن</h2>
+          <p>أخبرنا عن فكرتك في خطوات قصيرة، وتصلنا رسالتك مرتبة على واتساب.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="quote.html">اطلب عرض سعر</a>
+            <a class="btn btn--ghost" href="tool.html">صمّم لوحتك</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ الفوتر (مطابق في كل الصفحات) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="واسم ساين — الصفحة الرئيسية">
+          <img class="brand__mark" src="assets/images/brand/w-mark-sm.png" width="200" height="83" alt="" loading="lazy">
+          <span class="brand__text">
+            <span class="brand__name">واسم ساين</span>
+            <span class="brand__latin">WASM SIGN</span>
+          </span>
+        </a>
+        <p>للدعاية والإعلان والديكور: لوحات مضيئة، حروف بارزة، واجهات، هوية بصرية ومطبوعات.</p>
+      </div>
+      <nav aria-label="روابط الصفحات">
+        <h2 class="footer-title">الصفحات</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="process.html">كيف نعمل</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="tool.html">صمّم لوحتك</a></li>
+          <li><a href="quote.html">اطلب عرض سعر</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">مدننا</h2>
+        <ul class="footer-cities">
+          <li>الرياض</li>
+          <li>الدمام</li>
+          <li>جدة</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">تواصل معنا</h2>
+        <ul class="footer-contact">
+          <li>
+            <a href="tel:+966551875110">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              <span dir="ltr">055 187 5110</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/966551875110?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D8%B3%D9%85%20%D8%B3%D8%A7%D9%8A%D9%86." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+              واتساب
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> واسم ساين للدعاية والإعلان والديكور</span>
+      <span>المملكة العربية السعودية</span>
+    </div>
+  </footer>
+
+  <!-- ============ أزرار التواصل الثابتة ============ -->
+  <div class="contact-dock" role="complementary" aria-label="تواصل سريع">
+    <a class="contact-dock__btn contact-dock__btn--wa" href="https://wa.me/966551875110?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D8%B3%D9%85%20%D8%B3%D8%A7%D9%8A%D9%86." target="_blank" rel="noopener" aria-label="راسلنا على واتساب">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+      <span>واتساب</span>
+    </a>
+    <a class="contact-dock__btn contact-dock__btn--call" href="tel:+966551875110" aria-label="اتصل بنا 0551875110">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>اتصال</span>
+    </a>
+  </div>
+</body>
+</html>
